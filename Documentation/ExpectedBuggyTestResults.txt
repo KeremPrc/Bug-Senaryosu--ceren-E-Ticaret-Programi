@@ -1,0 +1,21 @@
+Buggy version aktif edildiğinde beklenen özet sonuç:
+
+Başarısız: 8
+Başarılı: 8
+Toplam: 16
+
+Fail olması beklenen testler:
+1. AddProduct_WhenQuantityZero_ShouldThrowException
+2. AddProduct_WhenQuantityNegative_ShouldThrowException
+3. AddProduct_WhenQuantityGreaterThanStock_ShouldThrowException
+4. GetTotalPrice_WhenCartHasMultipleProducts_ShouldReturnCorrectTotal
+5. CreateOrder_WhenCartIsEmpty_ShouldReturnFalse
+6. Pay_WhenAmountIsNegative_ShouldReturnFalse
+7. FullOrderProcess_WhenValidCartAndPayment_ShouldCompleteSuccessfully
+8. FullOrderProcess_WhenCartIsEmpty_ShouldNotCreateOrder
+
+Fixed version aktif edildiğinde beklenen özet sonuç:
+
+Başarısız: 0
+Başarılı: 16
+Toplam: 16

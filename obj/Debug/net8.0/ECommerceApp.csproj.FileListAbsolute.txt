@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\bin\Debug\net8.0\ECommerceApp.exe
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\bin\Debug\net8.0\ECommerceApp.deps.json
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\bin\Debug\net8.0\ECommerceApp.runtimeconfig.json
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\bin\Debug\net8.0\ECommerceApp.dll
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\bin\Debug\net8.0\ECommerceApp.pdb
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.AssemblyInfo.cs
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.dll
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\refint\ECommerceApp.dll
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.pdb
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ECommerceApp.genruntimeconfig.cache
+C:\Users\USER\Desktop\ECommerceApp_TESLIM_DUZENLENMIS_V2\obj\Debug\net8.0\ref\ECommerceApp.dll

@@ -1,0 +1,1 @@
+dotnet SDK bu ortamda kurulu değil; proje standart .NET 8/NUnit yapısında hazırlanmıştır.
